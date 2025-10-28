@@ -1,0 +1,57 @@
+# Global idea
+
+## **Concept**
+
+In Morocco, finding a reliable salon or barber can be frustrating — long waits, inconsistent prices, and no trusted review system.
+
+At the same time, many talented barbers and stylists struggle to attract clients because they **lack online visibility**.
+
+***SalonGO** is a Moroccan on-demand platform that revolutionizes how people connect with beauty and grooming professionals.*
+
+It bridges the gap between **clients** and **barbers, hairstylists, and beauty experts** through a flexible, secure, and location-based digital experience.
+
+With SalonGO, users can **book a salon visit** or request a **professional to come directly to their home or preferred location**.
+
+This flexibility makes beauty care **accessible, time-saving, and personalized**, while also empowering professionals who **don’t own a physical salon** to grow their business and reach more clients.
+
+Through **real-time geolocation**, **easy scheduling**, **secure communication**, and **transparent ratings**, SalonGO builds **trust** and **convenience** for both sides.
+
+> Whether it’s a quick haircut, a full beauty session, or a home service, SalonGO brings **style to your door** — anytime, anywhere.
+> 
+
+## What makes this idea strong:
+
+**Market fit in Morocco:**
+
+- Growing smartphone penetration and comfort with on-demand apps
+- Real frustration with salon wait times and pricing transparency
+- Large informal economy of independent stylists who could benefit from a platform
+- Cultural acceptance of home services (especially for women's beauty services)
+
+**Business model advantages:**
+
+- Two-sided marketplace = network effects as you grow
+- Commission-based revenue is proven (like Uber, Glovo)
+- Lower barrier to entry for professionals without physical locations
+- Potential for upselling (products, premium listings, subscriptions)
+
+## Key challenges to think through:
+
+**Trust & Safety:**
+
+- Home services require robust vetting (background checks, certifications)
+- Insurance/liability questions when professionals work off-site
+- User safety features (especially for women clients with male barbers, or vice versa)
+
+**Supply side:**
+
+- Cold start problem: need enough pros on platform to serve demand
+- Training professionals on app usage and service standards
+- Balancing salon-based vs mobile-only professionals
+
+**Operations:**
+
+- Payment processing in Morocco (cash vs digital)
+- Pricing strategy and commission rates that work for both sides
+- Quality control and dispute resolution
+- Logistics of equipment for home services
